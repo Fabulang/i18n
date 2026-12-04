@@ -420,6 +420,7 @@ en:
           spam: This recipient reported our email as spam.
           change: If you typed the address wrong, click %{cancel} and change it.
           cooldown: We won't email this address again for %{time}.
+          resume: You already started trying to subscribe in another tab. You have to continue there. If you've closed that tab, use the "Reopen the tab" link in the same email as the code we sent you.
   form:
     info:
       captcha: Checking you're not a robot...
@@ -445,7 +446,8 @@ en:
     verify:
       title: Final step
       intro: To complete this action, please verify that you own %{email}.
-      label: Enter the 6-digit code we just emailed to you
+      label: Enter the 6-digit code we emailed to you
+      existing: We already sent you a code, please use that one.
       button: Verify
       resend:
         prefix: Didn't receive the code?

@@ -420,6 +420,7 @@ de:
           spam: Der Empfänger hat unsere E-Mail als Spam gemeldet.
           change: Wenn du dich bei der Adresse vertippt hast, klicke auf %{cancel} und korrigiere sie.
           cooldown: Wir schicken für %{time|case:accusative|gender:masculine} keine weiteren E-Mails an diese Adresse.
+          resume: Du hast bereits in einem anderen Tab mit der Anmeldung begonnen. Du musst dort fortfahren. Falls du diesen Tab geschlossen hast, nutze den Link „Tab erneut öffnen“ in der E-Mail mit dem Code, den wir dir geschickt haben.
   form:
     info:
       captcha: Überprüfung, ob du kein Roboter bist...
@@ -445,7 +446,8 @@ de:
     verify:
       title: Letzter Schritt
       intro: Um fortzufahren, bestätige bitte, dass du Zugriff auf %{email} hast.
-      label: Gib den 6-stelligen Code ein, den wir dir gerade per E-Mail geschickt haben
+      label: Gib den 6-stelligen Code ein, den wir dir per E-Mail geschickt haben
+      existing: Wir haben dir bereits einen Code geschickt. Bitte verwende diesen.
       button: Bestätigen
       resend:
         prefix: Keinen Code erhalten?

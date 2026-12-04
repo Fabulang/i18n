@@ -391,6 +391,7 @@ it:
           spam: Il destinatario ha segnalato la nostra email come spam.
           change: Se hai digitato male l'indirizzo, fai clic su %{cancel} per correggerlo.
           cooldown: Non invieremo altre email a questo indirizzo per %{time}.
+          resume: Hai già iniziato a iscriverti in un'altra scheda. Devi continuare lì. Se hai chiuso quella scheda, usa il link «Riapri la scheda» nella stessa email in cui ti abbiamo inviato il codice.
   form:
     info:
       captcha: Verifica che tu non sia un robot...
@@ -416,7 +417,8 @@ it:
     verify:
       title: Ultimo passaggio
       intro: Per completare questa operazione, conferma di avere accesso a %{email}.
-      label: Inserisci il codice di 6 cifre che ti abbiamo appena inviato via email
+      label: Inserisci il codice di 6 cifre che ti abbiamo inviato via email
+      existing: Ti abbiamo già inviato un codice. Usa quello.
       button: Verifica
       resend:
         prefix: Non hai ricevuto il codice?

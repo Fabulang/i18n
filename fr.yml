@@ -391,6 +391,7 @@ fr:
           spam: Ce destinataire a signalé notre email comme spam.
           change: Si vous avez mal saisi l'adresse, cliquez sur %{cancel} pour la corriger.
           cooldown: Nous n'enverrons plus d'email à cette adresse pendant %{time}.
+          resume: Vous avez déjà commencé à vous abonner dans un autre onglet. Vous devez continuer dans cet onglet. Si vous l'avez fermé, utilisez le lien « Rouvrir l'onglet » dans l'e-mail contenant le code que nous vous avons envoyé.
   form:
     info:
       captcha: Vérification que vous n'êtes pas un robot...
@@ -416,7 +417,8 @@ fr:
     verify:
       title: Dernière étape
       intro: Pour terminer, veuillez confirmer que vous avez bien accès à %{email}.
-      label: Saisissez le code à 6 chiffres que nous venons de vous envoyer
+      label: Saisissez le code à 6 chiffres que nous vous avons envoyé par e-mail
+      existing: Nous vous avons déjà envoyé un code. Veuillez utiliser celui-ci.
       button: Vérifier
       resend:
         prefix: Vous n'avez pas reçu le code ?

@@ -420,6 +420,7 @@ pt-BR:
           spam: O destinatário marcou nosso email como spam.
           change: Se você digitou o endereço errado, clique em %{cancel} para corrigi-lo.
           cooldown: Não enviaremos outros emails para este endereço durante %{time}.
+          resume: Você já começou a se inscrever em outra aba. Você precisa continuar lá. Se fechou essa aba, use o link "Reabrir a aba" no mesmo e-mail em que enviamos o código.
   form:
     info:
       captcha: Verificando se você não é um robô...
@@ -445,7 +446,8 @@ pt-BR:
     verify:
       title: Etapa final
       intro: Para concluir esta ação, confirme que você tem acesso a %{email}.
-      label: Digite o código de 6 dígitos que acabamos de enviar para você
+      label: Digite o código de 6 dígitos que enviamos para você por e-mail
+      existing: Já enviamos um código para você. Por favor, use esse código.
       button: Verificar
       resend:
         prefix: Não recebeu o código?

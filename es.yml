@@ -419,6 +419,7 @@ es:
           spam: El destinatario marcó nuestro correo como spam.
           change: Si escribiste mal la dirección, haz clic en %{cancel} para corregirla.
           cooldown: No enviaremos más correos a esta dirección durante %{time}.
+          resume: Ya has empezado a suscribirte en otra pestaña. Tienes que continuar allí. Si has cerrado esa pestaña, usa el enlace «Volver a abrir la pestaña» del mismo correo en el que te enviamos el código.
   form:
     info:
       captcha: Verificando que no eres un robot...
@@ -444,7 +445,8 @@ es:
     verify:
       title: Último paso
       intro: Para completar esta acción, confirma que tienes acceso a %{email}.
-      label: Introduce el código de 6 dígitos que te acabamos de enviar por correo
+      label: Introduce el código de 6 dígitos que te enviamos por correo
+      existing: Ya te hemos enviado un código. Por favor, usa ese.
       button: Verificar
       resend:
         prefix: ¿No recibiste el código?
